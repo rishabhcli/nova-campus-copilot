@@ -18,6 +18,19 @@ export const metadata: Metadata = {
   title: "Nova Campus Copilot",
   description:
     "Demo-ready inbox triage for college, scholarship, and aid communications using a Nova-first adapter boundary.",
+  keywords: [
+    "Amazon Nova",
+    "college planning",
+    "scholarship workflow",
+    "financial aid",
+    "student operations",
+  ],
+  openGraph: {
+    title: "Nova Campus Copilot",
+    description:
+      "Student inbox triage with grounded deadlines, risk flags, and follow-up drafts powered by a Nova-ready adapter layer.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
