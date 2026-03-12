@@ -371,10 +371,11 @@ export class MockCampusCopilotAdapter implements CampusCopilotAdapter {
       followUpDrafts: drafts,
       provider: {
         mode: "mock",
-        label: "Local mock triage",
+        label: "Nova-ready demo mode",
         model: "deterministic-grounded-pipeline",
         grounded: true,
-        notes: "Runs without AWS credentials for local demos and tests.",
+        notes:
+          "Deterministic local inference keeps the demo stable while preserving the same structured contract used by the Amazon Nova Bedrock adapter.",
       },
     };
   }

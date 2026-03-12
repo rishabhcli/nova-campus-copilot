@@ -11,6 +11,12 @@ Nova Campus Copilot is a demo-ready student operations assistant that turns scat
 - Generates professional follow-up drafts for scholarship teams, aid offices, and housing contacts
 - Runs locally in mock mode by default, with an Amazon Nova adapter ready for AWS Bedrock
 
+## Why it fits Amazon Nova
+
+- Uses a dedicated Amazon Nova adapter boundary built for AWS Bedrock
+- Keeps demos deterministic while preserving the same grounded JSON contract used in the Nova path
+- Applies reasoning to a high-stakes operational workflow where missed deadlines have real consequences
+
 ## Architecture
 
 - `app/`: Next.js App Router frontend and API route
@@ -37,6 +43,11 @@ npm run dev
 ```
 
 Open `http://localhost:3000`.
+
+## Deployment
+
+- Production: `https://amazon-nova-seven.vercel.app`
+- Public repo: `https://github.com/rishabhcli/nova-campus-copilot`
 
 ## Scripts
 

@@ -254,7 +254,9 @@ export function CampusCopilot({
               <div className="chip-row">
                 <span className="chip success">
                   <Bot size={14} />
-                  {result.provider.mode === "bedrock" ? "Amazon Nova live" : "Local mock mode"}
+                  {result.provider.mode === "bedrock"
+                    ? "Amazon Nova live"
+                    : result.provider.label}
                 </span>
                 <span className="chip warn">
                   <ShieldAlert size={14} />

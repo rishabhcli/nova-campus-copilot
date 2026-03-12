@@ -636,7 +636,7 @@ code {
 .incident-head,
 .recovery-head {
   display: flex;
-  align-items: start;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
   margin-bottom: 0.8rem;
