@@ -1,0 +1,17 @@
+node_modules
+.next
+.vercel
+coverage
+dist
+*.log
+tsconfig.tsbuildinfo
+
+# Public repo hygiene
+AGENTS.md
+OPENCLAW_*
+hackathon.json
+research/
+devpost/
+artifacts/
+
+.vercel
